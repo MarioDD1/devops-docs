@@ -13,4 +13,4 @@
 
 Адрес сайта: <https://mariodd1.github.io/devops-docs/>.
 
-Контрольная проверка: [открыть журнал](missing-page.md).
+Контрольная проверка: [открыть журнал](incidents.md).
