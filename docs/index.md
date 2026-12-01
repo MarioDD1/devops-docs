@@ -12,3 +12,5 @@
 4. GitHub Pages публикует артефакт сборки.
 
 Адрес сайта: <https://mariodd1.github.io/devops-docs/>.
+
+Контрольная проверка: [открыть журнал](incidents.md).
